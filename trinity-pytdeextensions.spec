@@ -17,10 +17,10 @@ Name:		trinity-%{tde_pkg}
 # would lose to that package.
 Epoch:		2
 Version:	14.1.6
-Release:	1
+Release:	2
 Summary:	Python packages to support TDE applications (scripts)
 Group:		Development/Libraries/Python
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 #URL:		http://www.simonzone.com/software/pykdeextensions
 
 License:	GPLv2+
